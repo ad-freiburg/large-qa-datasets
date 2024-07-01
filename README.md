@@ -392,6 +392,14 @@ Due to the nature of the approach, the generated questions start with a wh-word 
 **Size:** 3,047 \
 **Data Collection:** The questions originally stem from Bing query logs.
 
+#### GeoQuestions1089
+*Kefalidis et al.* \
+**PDF:** <http://cgi.di.uoa.gr/~koubarak/publications/2023/ISWC_2023_GeoQuestions_paper-3.pdf>\
+**Dataset:** <https://github.com/AI-team-UoA/GeoQuestions1089/>\
+**Year of Publication:** 2023\
+**Size:** 1089 \
+**Data Collection:** The questions were crowdsourced from undergraduate students.
+
 
 ## QA datasets without corresponding publication
 
